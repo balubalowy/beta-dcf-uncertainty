@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Generated 4 MB raw Monte Carlo draw dump (recreated by python src/main.py)
+outputs/dcf_simulation_samples.csv
+
+# Office / OS temporary files
+~$*.xlsx
+~$*.docx
+.DS_Store
+Thumbs.db

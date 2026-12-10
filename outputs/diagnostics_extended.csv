@@ -1,0 +1,5 @@
+﻿Ticker,ADF_stat_comp,ADF_p_comp,ADF_stat_mkt,Zero_return_sessions_pct,AC1_comp,AC1_mkt,Beta_Dimson_daily,Beta_OLS_weekly,SE_OLS_weekly,Beta_MLE_weekly,Kurtosis_weekly,Beta_OLS_monthly,SE_OLS_monthly,Beta_MLE_monthly,nu_monthly,Kurtosis_monthly,JB_p_monthly,IQR_Norm_HC3,IQR_Change_HC3_pct
+LPP,-24.56,0.0,-15.01,1.12,-0.0386,-0.0579,1.1661,1.2759,0.1238,1.0808,21.05,1.41,0.2371,1.1169,4.2,7.58,0.0,1290.75,-56.95
+CLN,-27.43,0.0,-15.01,6.8,0.009,-0.0579,0.5351,0.5124,0.1132,0.4484,26.28,0.7153,0.2563,0.9534,2.92,15.45,0.0,1.93,-31.48
+CDR,-35.19,0.0,-15.01,1.36,0.0036,-0.0579,0.7267,0.6909,0.114,0.5144,7.56,0.7006,0.235,0.7255,7.49,3.4,0.8174,20.71,-13.83
+KGH,-19.43,0.0,-15.01,0.56,0.0275,-0.0579,1.4315,1.2095,0.0973,1.2472,3.5,1.0641,0.2167,1.1189,8.02,3.44,0.1725,7.81,-23.82
